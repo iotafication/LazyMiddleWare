@@ -9,17 +9,17 @@
 		<PackageId>Lazy Middleware</PackageId>
 		<PackageVersion>1.0.0</PackageVersion>
 		<Authors>Muhammad Fakhar Choudary</Authors>
-		<Description>Your package description here. Explain what your package does and what problems it solves.</Description>
+		<Description>A lightweight ASP.NET Core middleware that encapsulates common functionality and reduces boilerplate code. Simplifies middleware implementation with clean, reusable components that are easy to integrate into any .NET 8 web application.</Description>
 
 		<!-- Optional but Recommended -->
 		<Title>Lazy Middleware</Title>
 		<PackageTags>net8</PackageTags>
-		<PackageProjectUrl>https://github.com/yourusername/yourrepo</PackageProjectUrl>
+		<PackageProjectUrl>https://github.com/iotafication/LazyMiddleWare</PackageProjectUrl>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 
 		<!-- Repository Information -->
-		<RepositoryUrl>https://github.com/yourusername/yourrepo</RepositoryUrl>
+		<RepositoryUrl>https://github.com/iotafication/LazyMiddleWare</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
 
 		<!-- Build & Documentation -->
